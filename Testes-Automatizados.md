@@ -45,6 +45,8 @@ O relatorio HTML do Mochawesome fica publicado no GitHub Pages:
 
 Quando uma nova alteracao e enviada para `main`, a pagina e atualizada automaticamente apos a conclusao da pipeline.
 
+Para o primeiro deploy visual funcionar, o GitHub Pages precisa estar habilitado no repositorio em `Settings > Pages > Build and deployment > Source > GitHub Actions`. Se essa configuracao ainda nao estiver ativa, a CI continua passando e informa no resumo da execucao que o deploy visual foi pulado.
+
 ## Evidencias por execucao
 Os artifacts de cada execucao ficam disponiveis na aba Actions:
 
