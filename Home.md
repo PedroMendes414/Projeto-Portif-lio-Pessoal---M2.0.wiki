@@ -12,6 +12,7 @@ O escopo funcional foi estruturado a partir do epico [KAN-4 - Gestao de Campanha
 - [Regras de Negocio](Regras-de-Negocio)
 - [API e Contratos](API-e-Contratos)
 - [Casos de Teste](Casos-de-Teste)
+- [Testes Automatizados](Testes-Automatizados)
 - [Fluxos de Uso](Fluxos-de-Uso)
 - [Decisoes Tecnicas](Decisoes-Tecnicas)
 - [Glossario](Glossario)

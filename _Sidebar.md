@@ -7,6 +7,7 @@
 - [API e Contratos](API-e-Contratos)
 - [Como Executar a API](Como-Executar-a-API)
 - [Estrategia de Testes](Estrategia-de-Testes)
+- [Testes Automatizados](Testes-Automatizados)
 - [Casos de Teste](Casos-de-Teste)
 - [Fluxos de Uso](Fluxos-de-Uso)
 - [Decisoes Tecnicas](Decisoes-Tecnicas)
